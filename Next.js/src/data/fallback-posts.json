@@ -1,0 +1,15 @@
+[
+  {
+    "id": "1",
+    "slug": "exemple-article",
+    "title": { "rendered": "Article d'exemple" },
+    "content": { "rendered": "<p>Contenu de l'article...</p>" },
+    "date": "2023-01-01T00:00:00Z",
+    "modified": "2023-01-02T00:00:00Z",
+    "seo": {
+      "title": "Article d'exemple - Pretto",
+      "metaDesc": "Description de l'article",
+      "canonical": "https://www.pretto.fr/actualites/exemple-article"
+    }
+  }
+]
